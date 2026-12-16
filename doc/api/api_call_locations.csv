@@ -1,0 +1,382 @@
+﻿source_file,api,start_line,start_column,end_line,end_column,diagram_files,status
+ch2/mkrand16.c,getTimeSubstr,39,5,39,26,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch2/mkrand16.c,RAND_seed,40,5,40,26,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch2/mkrand16.c,RAND_bytes,41,9,41,31,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch2/mkrand16.c,printStr,43,5,43,25,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch2/rsagenkey.c,getTimeSubstr,34,5,34,26,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch2/rsagenkey.c,RAND_seed,35,5,35,26,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch2/rsagenkey.c,RSA_generate_key,37,15,37,55,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch2/rsagenkey.c,RSAPublicKey_dup,43,14,43,38,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch2/rsagenkey.c,PEM_write_RSAPublicKey,52,9,52,44,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch2/rsagenkey.c,PEM_write_RSAPrivateKey,55,9,55,74,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch2/rsagenkey.c,RSA_free,61,5,61,21,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch2/rsagenkey.c,RSA_free,62,5,62,21,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch3/aes_128_cbc.c,getTimeSubstr,39,5,39,27,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch3/aes_128_cbc.c,RAND_seed,40,5,40,27,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch3/aes_128_cbc.c,RAND_bytes,42,5,42,26,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch3/aes_128_cbc.c,RAND_bytes,43,5,43,23,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch3/aes_128_cbc.c,EVP_CIPHER_CTX_init,60,5,60,29,doc/openssl_1_0_8u_API_usage_diagram.md,found
+ch3/aes_128_cbc.c,EVP_CipherInit_ex,61,5,61,74,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch3/aes_128_cbc.c,EVP_aes_128_cbc,61,29,61,45,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch3/aes_128_cbc.c,EVP_CipherUpdate,63,15,63,77,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch3/aes_128_cbc.c,EVP_CipherFinal_ex,68,11,68,56,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch3/aes_128_cbc.c,EVP_CIPHER_CTX_cleanup,72,5,72,32,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch3/aes_128_cbc.c,EVP_CIPHER_CTX_init,85,5,85,29,doc/openssl_1_0_8u_API_usage_diagram.md,found
+ch3/aes_128_cbc.c,EVP_CipherInit_ex,86,5,86,74,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch3/aes_128_cbc.c,EVP_aes_128_cbc,86,29,86,45,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch3/aes_128_cbc.c,EVP_CipherUpdate,88,15,89,27,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch3/aes_128_cbc.c,EVP_CipherFinal_ex,94,11,94,55,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch3/aes_128_cbc.c,EVP_CIPHER_CTX_cleanup,98,5,98,32,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch4/rsa_des_crc.c,RSA_free,54,5,54,20,doc/openssl_1_0_8u_API_usage_diagram.md,found
+ch4/rsa_des_crc.c,RSA_free,55,5,55,21,doc/openssl_1_0_8u_API_usage_diagram.md,found
+ch4/rsa_des_crc.c,PEM_read_RSAPublicKey,68,14,68,56,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch4/rsa_des_crc.c,RSA_free,75,9,75,24,doc/openssl_1_0_8u_API_usage_diagram.md,found
+ch4/rsa_des_crc.c,PEM_read_RSAPrivateKey,90,15,90,58,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch4/rsa_des_crc.c,RSA_free,97,9,97,25,doc/openssl_1_0_8u_API_usage_diagram.md,found
+ch4/rsa_des_crc.c,getTimeSubstr,130,5,130,27,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch4/rsa_des_crc.c,RAND_seed,131,5,131,26,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch4/rsa_des_crc.c,RAND_bytes,132,9,132,40,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch4/rsa_des_crc.c,RAND_bytes,133,9,133,34,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch4/rsa_des_crc.c,RSA_public_encrypt,138,13,138,83,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch4/rsa_des_crc.c,EVP_CIPHER_CTX_init,161,5,161,29,doc/openssl_1_0_8u_API_usage_diagram.md,found
+ch4/rsa_des_crc.c,EVP_CipherInit_ex,162,11,163,40,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch4/rsa_des_crc.c,EVP_des_ede_cbc,162,35,162,51,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch4/rsa_des_crc.c,EVP_CipherUpdate,170,15,170,65,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch4/rsa_des_crc.c,EVP_CipherFinal_ex,185,11,185,49,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch4/rsa_des_crc.c,EVP_CIPHER_CTX_cleanup,198,5,198,32,doc/openssl_1_0_8u_API_usage_diagram.md,found
+ch4/rsa_des_crc.c,RSA_private_decrypt,247,11,247,83,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch4/rsa_des_crc.c,EVP_CIPHER_CTX_init,260,5,260,29,doc/openssl_1_0_8u_API_usage_diagram.md,found
+ch4/rsa_des_crc.c,EVP_CipherInit_ex,261,11,262,40,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch4/rsa_des_crc.c,EVP_des_ede_cbc,261,35,261,51,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch4/rsa_des_crc.c,EVP_CipherUpdate,269,15,269,65,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch4/rsa_des_crc.c,EVP_CipherFinal_ex,284,11,284,49,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch4/rsa_des_crc.c,EVP_CIPHER_CTX_cleanup,297,5,297,32,doc/openssl_1_0_8u_API_usage_diagram.md,found
+ch4/rsatest.c,getTimeSubstr,40,5,40,27,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch4/rsatest.c,RAND_seed,41,5,41,26,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch4/rsatest.c,RSA_free,58,5,58,21,doc/openssl_1_0_8u_API_usage_diagram.md,found
+ch4/rsatest.c,RSA_free,59,5,59,20,doc/openssl_1_0_8u_API_usage_diagram.md,found
+ch4/rsatest.c,RSA_generate_key,65,16,65,57,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch4/rsatest.c,RSAPublicKey_dup,72,15,72,40,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch4/rsatest.c,RSA_free,76,9,76,26,doc/openssl_1_0_8u_API_usage_diagram.md,found
+ch4/rsatest.c,PEM_write_RSAPrivateKey,96,11,96,73,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch4/rsatest.c,PEM_write_RSAPublicKey,114,11,114,44,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch4/rsatest.c,RSA_public_encrypt,162,13,163,54,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch4/rsatest.c,RSA_private_decrypt,224,13,225,55,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch5/rsa_sha1_sign_test.c,RAND_seed,35,5,35,24,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch5/rsa_sha1_sign_test.c,RSA_generate_key,36,15,36,55,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch5/rsa_sha1_sign_test.c,RSAPublicKey_dup,41,14,41,38,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch5/rsa_sha1_sign_test.c,RSA_free,44,9,44,25,doc/openssl_1_0_8u_API_usage_diagram.md,found
+ch5/rsa_sha1_sign_test.c,RSA_free,48,5,48,21,doc/openssl_1_0_8u_API_usage_diagram.md,found
+ch5/rsa_sha1_sign_test.c,RSA_free,50,9,50,24,doc/openssl_1_0_8u_API_usage_diagram.md,found
+ch5/rsa_sha1_sign_test.c,RSA_free,60,5,60,21,doc/openssl_1_0_8u_API_usage_diagram.md,found
+ch5/rsa_sha1_sign_test.c,EVP_PKEY_new,97,12,97,25,doc/openssl_1_0_8u_API_usage_diagram.md,found
+ch5/rsa_sha1_sign_test.c,EVP_PKEY_set1_RSA,102,14,102,45,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch5/rsa_sha1_sign_test.c,EVP_MD_CTX_init,109,5,109,25,doc/openssl_1_0_8u_API_usage_diagram.md,found
+ch5/rsa_sha1_sign_test.c,EVP_SignInit_ex,111,14,111,52,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch5/rsa_sha1_sign_test.c,EVP_sha1,111,36,111,45,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch5/rsa_sha1_sign_test.c,EVP_SignUpdate,117,14,117,52,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch5/rsa_sha1_sign_test.c,EVP_SignFinal,123,14,123,54,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch5/rsa_sha1_sign_test.c,EVP_PKEY_new,150,13,150,26,doc/openssl_1_0_8u_API_usage_diagram.md,found
+ch5/rsa_sha1_sign_test.c,EVP_PKEY_set1_RSA,156,14,156,45,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch5/rsa_sha1_sign_test.c,EVP_MD_CTX_init,163,5,163,25,doc/openssl_1_0_8u_API_usage_diagram.md,found
+ch5/rsa_sha1_sign_test.c,EVP_VerifyInit_ex,165,14,165,54,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch5/rsa_sha1_sign_test.c,EVP_sha1,165,38,165,47,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch5/rsa_sha1_sign_test.c,EVP_VerifyUpdate,172,14,172,54,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch5/rsa_sha1_sign_test.c,EVP_VerifyFinal,179,14,179,57,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch5/rsa_sha1_sign_test.c,getTimeSubstr,,,,,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,not_found_in_source
+ch7/hash_sign.c,EVP_MD_CTX_init,89,5,89,25,doc/openssl_1_0_8u_API_usage_diagram.md,found
+ch7/hash_sign.c,PEM_read_RSAPrivateKey,95,15,95,58,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch7/hash_sign.c,EVP_PKEY_new,102,12,102,25,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch7/hash_sign.c,EVP_PKEY_set1_RSA,107,11,107,42,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch7/hash_sign.c,EVP_SignInit_ex,118,11,118,49,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch7/hash_sign.c,EVP_sha1,118,33,118,42,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch7/hash_sign.c,EVP_SignUpdate,125,15,125,47,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch7/hash_sign.c,EVP_SignFinal,134,11,134,52,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch7/hash_sign.c,RSA_free,171,5,171,21,doc/openssl_1_0_8u_API_usage_diagram.md,found
+ch7/hash_sign.c,EVP_MD_CTX_init,188,5,188,25,doc/openssl_1_0_8u_API_usage_diagram.md,found
+ch7/hash_sign.c,PEM_read_RSAPublicKey,194,14,194,56,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch7/hash_sign.c,EVP_PKEY_new,201,12,201,25,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch7/hash_sign.c,EVP_PKEY_set1_RSA,206,11,206,41,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch7/hash_sign.c,EVP_VerifyInit_ex,226,11,226,51,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch7/hash_sign.c,EVP_sha1,226,35,226,44,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch7/hash_sign.c,EVP_VerifyUpdate,233,15,233,49,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch7/hash_sign.c,EVP_VerifyFinal,242,11,242,53,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch7/hash_sign.c,RSA_free,257,5,257,20,doc/openssl_1_0_8u_API_usage_diagram.md,found
+ch8/client0.c,open,46,10,46,38,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch8/client0.c,read,51,11,51,29,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch8/client0.c,DES_set_key,57,5,57,35,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch8/client0.c,DES_ncbc_encrypt,60,5,62,16,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch8/client0.c,multiple8,63,17,63,49,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch8/client0.c,socket,69,14,69,45,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch8/client0.c,connect,74,11,75,11,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch8/client0.c,send,81,5,81,44,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch8/client0.c,send,82,5,82,37,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch8/server0.c,open,82,14,82,42,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch8/server0.c,read,87,15,87,33,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch8/server0.c,DES_set_key,94,9,94,39,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch8/server0.c,DES_ncbc_encrypt,97,9,97,100,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch8/server0.c,labs,98,13,98,49,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch8/server0.c,send,100,13,100,37,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch8/server0.c,send,103,13,103,37,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_client.c,SSL_library_init,32,9,32,26,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_client.c,SSL_load_error_strings,33,9,33,32,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_client.c,SSLv23_client_method,36,12,36,33,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_client.c,SSL_CTX_new,37,11,37,27,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_client.c,SSL_CTX_load_verify_locations,43,11,43,64,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_client.c,SSL_CTX_set_verify,49,5,49,50,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_client.c,BIO_new_ssl_connect,50,12,50,35,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_client.c,BIO_get_ssl,56,5,56,28,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_client.c,SSL_set_mode,61,5,61,42,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_client.c,X509_VERIFY_PARAM_set1_host,62,11,62,74,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_client.c,SSL_get0_param,62,39,62,57,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_client.c,BIO_set_conn_hostname,68,5,68,49,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_client.c,BIO_do_connect,74,11,74,30,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_client.c,BIO_do_handshake,80,11,80,33,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_client.c,SSL_get_server_tmp_key,87,8,87,43,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_client.c,EVP_PKEY_get1_EC_KEY,88,17,88,44,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_client.c,OBJ_nid2sn,89,17,89,77,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_client.c,EC_GROUP_get_curve_name,89,28,89,76,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_client.c,EC_KEY_get0_group,89,52,89,75,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_client.c,SSL_get_version,92,53,92,72,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_client.c,SSL_get_cipher_name,93,12,93,35,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_client.c,BIO_puts,95,5,95,44,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_client.c,BIO_read,97,15,97,42,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_client.c,BIO_write,99,9,99,35,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_client.c,BIO_free_all,101,5,101,22,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_client.c,SSL_CTX_free,103,5,103,21,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_server.c,SSL_library_init,27,9,27,26,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_server.c,SSL_load_error_strings,28,9,28,32,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_server.c,SSLv23_server_method,32,12,32,33,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_server.c,SSL_CTX_new,33,11,33,27,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_server.c,SSL_CTX_use_certificate_chain_file,39,11,39,64,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_server.c,SSL_CTX_use_PrivateKey_file,45,11,45,75,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_server.c,SSL_CTX_check_private_key,51,11,51,40,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_server.c,BIO_new_ssl,58,12,58,29,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_server.c,BIO_get_ssl,64,5,64,28,doc/openssl_1_0_8u_API_usage_diagram.md,found
+ch9/ssl_server.c,SSL_set_mode,69,5,69,42,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_server.c,BIO_push,75,12,75,31,doc/openssl_1_0_8u_API_usage_diagram.md,found
+ch9/ssl_server.c,BIO_new_accept,76,12,76,33,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_server.c,BIO_set_accept_bios,82,5,82,35,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_server.c,BIO_do_accept,88,9,88,27,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_server.c,BIO_do_accept,93,9,93,28,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_server.c,BIO_pop,98,12,98,24,doc/openssl_1_0_8u_API_usage_diagram.md,found
+ch9/ssl_server.c,BIO_free_all,99,5,99,22,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_server.c,BIO_do_handshake,100,9,100,31,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_server.c,BIO_puts,105,5,105,80,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_server.c,BIO_puts,106,5,106,66,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_server.c,BIO_puts,107,5,107,25,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_server.c,BIO_gets,109,15,109,42,doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_server.c,BIO_write,111,9,111,36,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_server.c,BIO_write,112,9,112,35,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_server.c,BIO_puts,115,5,115,60,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_server.c,BIO_puts,116,5,116,24,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_server.c,BIO_flush,118,5,118,19,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_server.c,BIO_free_all,119,5,119,22,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch9/ssl_server.c,SSL_CTX_free,120,5,120,21,doc/openssl_1_0_8u_API_usage_diagram.md | doc/openssl_1_0_8u_API_usage_per_file_diagram.md,found
+ch2/pqc/pqc_mkrand16.c,getTimeSubstr,39,5,39,26,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch2/pqc/pqc_mkrand16.c,RAND_seed,40,5,40,26,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch2/pqc/pqc_mkrand16.c,RAND_bytes,41,9,41,31,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch2/pqc/pqc_mkrand16.c,printStr,43,5,43,25,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch2/pqc/pqc_mldsa_genkey.c,getTimeSubstr,36,5,36,26,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch2/pqc/pqc_mldsa_genkey.c,RAND_seed,37,5,37,26,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch2/pqc/pqc_mldsa_genkey.c,EVP_PKEY_CTX_new_from_name,39,11,39,61,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch2/pqc/pqc_mldsa_genkey.c,EVP_PKEY_keygen_init,40,23,40,47,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch2/pqc/pqc_mldsa_genkey.c,EVP_PKEY_keygen,41,8,41,34,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch2/pqc/pqc_mldsa_genkey.c,PEM_write_PUBKEY,52,9,52,36,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch2/pqc/pqc_mldsa_genkey.c,PEM_write_PrivateKey,57,9,57,68,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch2/pqc/pqc_mldsa_genkey.c,EVP_PKEY_free,65,5,65,23,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch3/pqc/pqc_aes_256_cbc.c,getTimeSubstr,39,5,39,27,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch3/pqc/pqc_aes_256_cbc.c,RAND_seed,40,5,40,27,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch3/pqc/pqc_aes_256_cbc.c,RAND_bytes,42,5,42,26,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch3/pqc/pqc_aes_256_cbc.c,RAND_bytes,43,5,43,23,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch3/pqc/pqc_aes_256_cbc.c,EVP_CIPHER_CTX_new,60,11,60,30,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch3/pqc/pqc_aes_256_cbc.c,EVP_CipherInit_ex,61,5,61,73,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch3/pqc/pqc_aes_256_cbc.c,EVP_aes_256_cbc,61,28,61,44,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch3/pqc/pqc_aes_256_cbc.c,EVP_CipherUpdate,63,15,63,76,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch3/pqc/pqc_aes_256_cbc.c,EVP_CipherFinal_ex,68,11,68,55,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch3/pqc/pqc_aes_256_cbc.c,EVP_CIPHER_CTX_free,72,5,72,28,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch3/pqc/pqc_aes_256_cbc.c,EVP_CIPHER_CTX_new,85,11,85,30,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch3/pqc/pqc_aes_256_cbc.c,EVP_CipherInit_ex,86,5,86,73,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch3/pqc/pqc_aes_256_cbc.c,EVP_aes_256_cbc,86,28,86,44,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch3/pqc/pqc_aes_256_cbc.c,EVP_CipherUpdate,88,15,89,27,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch3/pqc/pqc_aes_256_cbc.c,EVP_CipherFinal_ex,94,11,94,54,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch3/pqc/pqc_aes_256_cbc.c,EVP_CIPHER_CTX_free,98,5,98,28,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_envelope.c,read_public_key,62,11,62,34,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_envelope.c,read_private_key,65,12,65,36,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_envelope.c,EVP_PKEY_free,77,5,77,22,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch4/pqc/pqc_mlkem_envelope.c,EVP_PKEY_free,78,5,78,23,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch4/pqc/pqc_mlkem_envelope.c,EVP_PKEY_CTX_new_from_pkey,128,11,128,53,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_envelope.c,EVP_PKEY_encapsulate_init,133,9,133,44,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_envelope.c,EVP_PKEY_encapsulate,138,9,139,41,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_envelope.c,RAND_bytes,151,9,151,62,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_envelope.c,EVP_CIPHER_CTX_new,170,14,170,33,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch4/pqc/pqc_mlkem_envelope.c,EVP_EncryptInit_ex,172,9,173,59,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_envelope.c,EVP_aes_256_gcm,172,36,172,52,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_envelope.c,EVP_EncryptUpdate,177,9,177,68,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_envelope.c,EVP_EncryptUpdate,186,17,186,70,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_envelope.c,EVP_EncryptFinal_ex,202,9,202,48,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_envelope.c,EVP_CIPHER_CTX_ctrl,208,9,208,71,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_envelope.c,EVP_CIPHER_CTX_free,225,5,225,31,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch4/pqc/pqc_mlkem_envelope.c,EVP_PKEY_CTX_new_from_pkey,285,11,285,54,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_envelope.c,EVP_PKEY_decapsulate_init,290,9,290,44,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_envelope.c,EVP_PKEY_decapsulate,294,9,295,36,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_envelope.c,EVP_CIPHER_CTX_new,304,14,304,33,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch4/pqc/pqc_mlkem_envelope.c,EVP_DecryptInit_ex,306,9,307,59,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_envelope.c,EVP_aes_256_gcm,306,36,306,52,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_envelope.c,EVP_DecryptUpdate,311,9,311,68,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_envelope.c,EVP_DecryptUpdate,329,13,329,69,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_envelope.c,EVP_CIPHER_CTX_ctrl,342,9,342,71,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_envelope.c,EVP_DecryptFinal_ex,346,9,346,48,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_envelope.c,EVP_CIPHER_CTX_free,363,5,363,31,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch4/pqc/pqc_mlkem_file.c,generate_mlkem_key,49,11,49,30,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_file.c,EVP_PKEY_free,64,5,64,22,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch4/pqc/pqc_mlkem_file.c,EVP_PKEY_CTX_new_from_name,70,25,70,76,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch4/pqc/pqc_mlkem_file.c,EVP_PKEY_keygen_init,78,14,78,38,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch4/pqc/pqc_mlkem_file.c,EVP_PKEY_generate,84,14,84,41,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch4/pqc/pqc_mlkem_file.c,EVP_PKEY_free,87,9,87,26,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch4/pqc/pqc_mlkem_file.c,PEM_write_PrivateKey,105,14,105,71,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_file.c,PEM_write_PUBKEY,120,14,120,40,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_file.c,EVP_PKEY_CTX_new_from_pkey,151,15,151,57,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_file.c,EVP_PKEY_encapsulate_init,156,14,156,53,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_file.c,EVP_PKEY_encapsulate,161,14,163,53,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_file.c,RAND_bytes,173,9,173,40,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_file.c,EVP_CIPHER_CTX_new,195,18,195,37,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch4/pqc/pqc_mlkem_file.c,EVP_EncryptInit_ex,200,14,201,53,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_file.c,EVP_aes_256_gcm,200,45,200,61,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_file.c,EVP_EncryptUpdate,211,22,212,69,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_file.c,EVP_EncryptFinal_ex,229,14,229,71,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_file.c,EVP_CIPHER_CTX_ctrl,236,14,237,50,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_file.c,EVP_CIPHER_CTX_free,256,5,256,35,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch4/pqc/pqc_mlkem_file.c,EVP_PKEY_CTX_new_from_pkey,330,15,330,57,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_file.c,EVP_PKEY_decapsulate_init,335,14,335,53,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_file.c,EVP_PKEY_decapsulate,340,14,342,53,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_file.c,EVP_CIPHER_CTX_new,352,18,352,37,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch4/pqc/pqc_mlkem_file.c,EVP_DecryptInit_ex,357,14,358,53,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_file.c,EVP_aes_256_gcm,357,45,357,61,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_file.c,EVP_DecryptUpdate,380,18,381,65,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_file.c,EVP_CIPHER_CTX_ctrl,395,14,396,50,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_file.c,EVP_DecryptFinal_ex,401,14,401,71,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch4/pqc/pqc_mlkem_file.c,EVP_CIPHER_CTX_free,421,5,421,35,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch5/pqc/pqc_mldsa_sign_test.c,generateKey,34,11,34,23,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch5/pqc/pqc_mldsa_sign_test.c,EVP_PKEY_free,39,9,39,26,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch5/pqc/pqc_mldsa_sign_test.c,EVP_PKEY_free,49,5,49,22,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch5/pqc/pqc_mldsa_sign_test.c,EVP_PKEY_CTX_new_from_name,88,11,88,57,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch5/pqc/pqc_mldsa_sign_test.c,EVP_PKEY_keygen_init,94,14,94,38,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch5/pqc/pqc_mldsa_sign_test.c,EVP_PKEY_generate,101,14,101,41,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch5/pqc/pqc_mldsa_sign_test.c,EVP_MD_CTX_new,117,11,117,26,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch5/pqc/pqc_mldsa_sign_test.c,EVP_DigestSignInit_ex,123,14,123,75,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch5/pqc/pqc_mldsa_sign_test.c,EVP_DigestSign,130,14,130,67,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch5/pqc/pqc_mldsa_sign_test.c,EVP_MD_CTX_free,136,5,136,24,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch5/pqc/pqc_mldsa_sign_test.c,EVP_MD_CTX_free,141,5,141,24,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch5/pqc/pqc_mldsa_sign_test.c,EVP_MD_CTX_new,151,11,151,26,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch5/pqc/pqc_mldsa_sign_test.c,EVP_DigestVerifyInit_ex,157,14,157,76,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch5/pqc/pqc_mldsa_sign_test.c,EVP_DigestVerify,164,14,164,69,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch5/pqc/pqc_mldsa_sign_test.c,EVP_MD_CTX_free,167,5,167,24,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,PEM_read_PrivateKey,107,12,107,52,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,EVP_MD_CTX_new,120,11,120,26,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,EVP_DigestInit_ex,125,11,125,52,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,EVP_sha512,125,34,125,45,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,EVP_DigestUpdate,132,15,132,48,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,EVP_DigestFinal_ex,141,11,141,50,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,signHashed,146,11,146,59,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,EVP_MD_CTX_free,179,5,179,24,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,EVP_PKEY_free,180,5,180,23,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,PEM_read_PUBKEY,203,12,203,48,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,EVP_MD_CTX_new,225,11,225,26,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,EVP_DigestInit_ex,230,11,230,52,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,EVP_sha512,230,34,230,45,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,EVP_DigestUpdate,237,15,237,48,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,EVP_DigestFinal_ex,246,11,246,50,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,verifyHashed,251,11,251,60,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,EVP_MD_CTX_free,264,5,264,24,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,EVP_PKEY_free,265,5,265,24,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,EVP_PKEY_is_a,335,9,335,36,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,EVP_MD_CTX_new,345,11,345,26,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,EVP_DigestSignInit_ex,350,11,350,74,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,EVP_MD_CTX_free,353,9,353,28,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,EVP_DigestSign,357,11,357,58,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,EVP_MD_CTX_free,358,5,358,24,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,EVP_PKEY_is_a,374,9,374,36,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,EVP_MD_CTX_new,384,11,384,26,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,EVP_DigestVerifyInit_ex,389,11,389,76,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,EVP_MD_CTX_free,392,9,392,28,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,EVP_DigestVerify,395,11,395,60,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch7/pqc/pqc_hash_sign.c,EVP_MD_CTX_free,396,5,396,24,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch8/pqc/pqc_client0.c,open,50,10,50,38,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch8/pqc/pqc_client0.c,read,55,11,55,33,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch8/pqc/pqc_client0.c,RAND_bytes,62,11,62,35,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch8/pqc/pqc_client0.c,EVP_CIPHER_CTX_new,67,11,67,30,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch8/pqc/pqc_client0.c,EVP_EncryptInit_ex,72,8,72,69,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch8/pqc/pqc_client0.c,EVP_aes_256_gcm,72,32,72,48,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch8/pqc/pqc_client0.c,EVP_EncryptUpdate,73,5,74,56,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch8/pqc/pqc_client0.c,EVP_EncryptFinal_ex,75,5,75,62,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch8/pqc/pqc_client0.c,EVP_CIPHER_CTX_ctrl,76,5,77,44,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch8/pqc/pqc_client0.c,EVP_CIPHER_CTX_free,81,5,81,28,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch8/pqc/pqc_client0.c,send,100,5,100,44,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch8/pqc/pqc_client0.c,send,101,5,101,37,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch8/pqc/pqc_server0.c,open,85,14,85,42,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch8/pqc/pqc_server0.c,read,90,15,90,37,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch8/pqc/pqc_server0.c,EVP_CIPHER_CTX_new,97,15,97,34,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch8/pqc/pqc_server0.c,EVP_DecryptInit_ex,103,13,103,74,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch8/pqc/pqc_server0.c,EVP_aes_256_gcm,103,37,103,53,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch8/pqc/pqc_server0.c,EVP_DecryptUpdate,104,9,105,47,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch8/pqc/pqc_server0.c,EVP_CIPHER_CTX_ctrl,106,9,107,48,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch8/pqc/pqc_server0.c,EVP_DecryptFinal_ex,108,9,108,47,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch8/pqc/pqc_server0.c,EVP_CIPHER_CTX_free,110,9,110,32,doc/openssl_3_5_8_API_usage_diagram.md,found
+ch8/pqc/pqc_server0.c,labs,111,28,111,64,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch8/pqc/pqc_server0.c,send,113,13,113,37,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch8/pqc/pqc_server0.c,send,116,13,116,37,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_client.c,TLS_client_method,34,12,34,30,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_client.c,SSL_CTX_new,35,11,35,27,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_client.c,SSL_CTX_set_min_proto_version,41,11,41,60,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_client.c,SSL_CTX_set_max_proto_version,47,11,47,60,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_client.c,SSL_CTX_set1_groups_list,53,11,53,76,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_client.c,SSL_CTX_set1_sigalgs_list,59,11,59,51,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_client.c,SSL_CTX_load_verify_locations,65,11,65,64,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_client.c,SSL_CTX_set_verify,71,5,71,50,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_client.c,BIO_new_ssl_connect,72,12,72,35,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_client.c,BIO_get_ssl,78,5,78,28,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_client.c,SSL_set_mode,83,5,83,42,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_client.c,X509_VERIFY_PARAM_set1_host,84,11,84,74,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_client.c,SSL_get0_param,84,39,84,57,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_client.c,BIO_set_conn_hostname,90,5,90,49,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_client.c,BIO_do_connect,96,11,96,30,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_client.c,BIO_do_handshake,102,11,102,33,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_client.c,SSL_get0_group_name,110,5,110,28,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_client.c,SSL_get_cipher_name,110,31,110,54,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_client.c,BIO_puts,112,5,112,44,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_client.c,BIO_read,114,15,114,42,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_client.c,BIO_write,116,9,116,35,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_client.c,BIO_free_all,118,5,118,22,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_client.c,SSL_CTX_free,120,5,120,21,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,TLS_server_method,33,12,33,30,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,SSL_CTX_new,34,11,34,27,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,SSL_CTX_set_min_proto_version,40,11,40,60,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,SSL_CTX_set_max_proto_version,46,11,46,60,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,SSL_CTX_set1_groups_list,52,11,52,76,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,SSL_CTX_set1_sigalgs_list,58,11,58,51,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,SSL_CTX_use_certificate_chain_file,64,11,64,64,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,SSL_CTX_use_PrivateKey_file,70,11,70,75,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,SSL_CTX_check_private_key,76,11,76,40,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,EVP_PKEY_is_a,82,11,82,66,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,SSL_CTX_get0_privatekey,82,25,82,52,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,BIO_new_ssl,88,12,88,29,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,BIO_get_ssl,94,5,94,28,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,SSL_set_mode,99,5,99,42,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,BIO_new_accept,106,12,106,33,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,BIO_set_accept_bios,112,5,112,35,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,BIO_do_accept,118,9,118,27,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,BIO_do_accept,123,9,123,28,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,BIO_free_all,129,5,129,22,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,BIO_do_handshake,130,9,130,31,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,BIO_puts,135,5,135,80,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,BIO_puts,136,5,136,66,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,BIO_puts,137,5,137,25,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,BIO_gets,139,15,139,42,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,BIO_write,141,9,141,36,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,BIO_write,142,9,142,35,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,BIO_puts,145,5,145,60,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,BIO_puts,146,5,146,24,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,BIO_flush,148,5,148,19,doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,BIO_free_all,149,5,149,22,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
+ch9/pqc/pqc_ssl_server.c,SSL_CTX_free,150,5,150,21,doc/openssl_3_5_8_API_usage_diagram.md | doc/openssl_3_5_8_API_usage_per_file_diagram.md,found
