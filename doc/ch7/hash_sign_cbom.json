@@ -1,0 +1,56 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-16T16:28:41+09:00",
+    "component": {
+      "type": "application",
+      "bom-ref": "application:hash-sign",
+      "name": "hash_sign",
+      "description": "Signs and verifies regular files in a directory using RSA and SHA-1, storing each signature in the directory's .hash subdirectory.",
+      "properties": [
+        {"name": "sourceFile", "value": "ch7/hash_sign.c"},
+        {"name": "analysisMethod", "value": "source-code, Makefile, build.sh and test fixtures"},
+        {"name": "buildFile", "value": "ch7/Makefile"},
+        {"name": "testCommand", "value": "From the project root: make -C ch7. This signs and verifies a copy of the sample directory, then modifies file0.txt and expects verification to fail."},
+        {"name": "testScript", "value": "From the project root: ./ch7/build.sh runs the RSA-SHA1 test followed by the HashML-DSA-65 test, stopping on failure."},
+        {"name": "testInput", "value": "Default inputs are ch7/privKey.pem, ch7/pubKey.pem and the regular files in ch7/sampledir, including file0.txt. The sample directory's existing .hash signatures are removed from the copy before new signatures are created."},
+        {"name": "testOutputs", "value": "The test creates ch7/hash-sign-test, including .hash/<filename>.sig, and appends text to its file0.txt. The original sample directory is not modified."},
+        {"name": "testSuccessCondition", "value": "Signing and initial verification exit successfully, and the verification command after modifying file0.txt exits nonzero."},
+        {"name": "testLimitations", "value": "The test treats any nonzero result after modification as success; it does not distinguish an invalid signature from another verification error. The Makefile recursively removes the configured TEST_DIR before copying the sample; an existing test directory will be lost."}
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "library:openssl-libcrypto",
+      "name": "OpenSSL libcrypto",
+      "description": "Linked with -lcrypto. OPENSSL102 defaults to an openssl-1.0.2u installation path; the path can be overridden and the actual linked version is not verified."
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:rsa",
+      "name": "RSA",
+      "description": "RSA signing and verification use keys read from PEM files. The source does not fix a key size; the supplied default public key is 512 bits, which is insecure for production.",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {"primitive": "signature", "cryptoFunctions": ["sign", "verify"]}
+      }
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:sha-1",
+      "name": "SHA-1",
+      "description": "EVP_sha1 selects SHA-1 for hashing the file during RSA signing and verification. SHA-1 is deprecated for digital signatures.",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {"primitive": "hash", "cryptoFunctions": ["digest"]}
+      }
+    }
+  ],
+  "dependencies": [
+    {"ref": "application:hash-sign", "dependsOn": ["library:openssl-libcrypto", "crypto:rsa", "crypto:sha-1"]}
+  ]
+}

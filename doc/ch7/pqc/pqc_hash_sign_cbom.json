@@ -1,0 +1,56 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-16T16:28:41+09:00",
+    "component": {
+      "type": "application",
+      "bom-ref": "application:pqc-hash-sign",
+      "name": "pqc_hash_sign",
+      "description": "Signs and verifies regular files in a directory using HashML-DSA-65 with a SHA-512 prehash, storing each signature in the directory's .hash subdirectory.",
+      "properties": [
+        {"name": "sourceFile", "value": "ch7/pqc/pqc_hash_sign.c"},
+        {"name": "analysisMethod", "value": "source-code, Makefile, build.sh and test fixtures"},
+        {"name": "buildFile", "value": "ch7/pqc/Makefile"},
+        {"name": "testCommand", "value": "From the project root: make -C ch7/pqc. This signs and verifies a copy of the sample directory, then modifies file0.txt and expects verification to fail."},
+        {"name": "testScript", "value": "From the project root: ./ch7/build.sh runs the RSA-SHA1 test followed by the HashML-DSA-65 test, stopping on failure."},
+        {"name": "testInput", "value": "Default inputs are ch7/pqc/mldsa_priv.pem, ch7/pqc/mldsa_pub.pem and the regular files in ch7/pqc/sampledir, including file0.txt. The sample directory's existing .hash signatures are removed from the copy before new signatures are created."},
+        {"name": "testOutputs", "value": "The test creates ch7/pqc/pqc-hash-sign-test, including .hash/<filename>.sig, and appends text to its file0.txt. The original sample directory is not modified."},
+        {"name": "testSuccessCondition", "value": "Signing and initial verification exit successfully, and the verification command after modifying file0.txt exits nonzero."},
+        {"name": "testLimitations", "value": "The test treats any nonzero result after modification as success; it does not distinguish an invalid signature from another verification error. The Makefile recursively removes the configured TEST_DIR before copying the sample; an existing test directory will be lost."}
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "library:openssl-libcrypto",
+      "name": "OpenSSL libcrypto",
+      "description": "Linked with -lcrypto. OPENSSL358 defaults to an openssl-3.5.8 installation path; the path and library directory can be overridden and the actual linked version is not verified."
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:hashml-dsa-65-sha-512",
+      "name": "HashML-DSA-65 with SHA-512",
+      "description": "The source constructs the prehash message using an empty context, the SHA-512 OID and the file digest, then signs or verifies it using ML-DSA-65 with message-encoding set to 0. Keys are read from PEM files and checked as ML-DSA-65; the program does not generate keys.",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {"primitive": "signature", "parameterSetIdentifier": "65", "cryptoFunctions": ["sign", "verify"]}
+      }
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:sha-512",
+      "name": "SHA-512",
+      "description": "EVP_sha512 selects SHA-512 for incremental hashing of file contents before constructing the HashML-DSA prehash message.",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {"primitive": "hash", "parameterSetIdentifier": "512", "cryptoFunctions": ["digest"]}
+      }
+    }
+  ],
+  "dependencies": [
+    {"ref": "application:pqc-hash-sign", "dependsOn": ["library:openssl-libcrypto", "crypto:hashml-dsa-65-sha-512", "crypto:sha-512"]}
+  ]
+}

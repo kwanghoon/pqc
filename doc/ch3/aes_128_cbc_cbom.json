@@ -1,0 +1,46 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-16T16:18:34+09:00",
+    "component": {
+      "type": "application",
+      "bom-ref": "application:aes-128-cbc",
+      "name": "aes_128_cbc",
+      "description": "AES-128-CBC file encryption and decryption test using an in-memory random key and IV.",
+      "properties": [
+        {"name": "sourceFile", "value": "ch3/aes_128_cbc.c"},
+        {"name": "analysisMethod", "value": "source-code, Makefile, build.sh and test input"},
+        {"name": "buildFile", "value": "ch3/Makefile"},
+        {"name": "testCommand", "value": "From the project root: make -C ch3 && cmp ch3/foo.txt ch3/foo.dec. The Makefile runs the program; the separate cmp checks the output."},
+        {"name": "testScript", "value": "From the project root: ./ch3/build.sh runs and compares the AES-128-CBC test, then the AES-256-CBC test, stopping on failure."},
+        {"name": "testInput", "value": "ch3/foo.txt is the default plaintext input. The program calls RAND_bytes for a 16-byte key and a 16-byte IV on each run but does not check the return values."},
+        {"name": "testOutputs", "value": "ch3/foo.enc and ch3/foo.dec. The build script compares ch3/foo.dec with ch3/foo.txt using cmp."},
+        {"name": "testSuccessCondition", "value": "The program exits with status 0 and cmp confirms that the decrypted output matches the complete input file."},
+        {"name": "testLimitations", "value": "The default test checks a successful round trip, not rejection of modified ciphertext. Output paths can be overwritten; the random key and IV are not saved for later decryption."}
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "library:openssl-libcrypto",
+      "name": "OpenSSL libcrypto",
+      "description": "Linked with -lcrypto. OPENSSL102 defaults to an openssl-1.0.2u installation path; the path can be overridden and the actual linked version is not verified."
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:aes-128-cbc",
+      "name": "AES-128-CBC",
+      "description": "EVP_aes_128_cbc encrypts and decrypts with a 128-bit key, a 16-byte IV and default PKCS#7 padding. CBC alone does not authenticate the ciphertext.",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {"primitive": "block-cipher", "parameterSetIdentifier": "128", "mode": "cbc", "padding": "pkcs7", "cryptoFunctions": ["encrypt", "decrypt"]}
+      }
+    }
+  ],
+  "dependencies": [
+    {"ref": "application:aes-128-cbc", "dependsOn": ["library:openssl-libcrypto", "crypto:aes-128-cbc"]}
+  ]
+}

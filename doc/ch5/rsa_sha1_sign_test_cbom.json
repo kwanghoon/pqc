@@ -1,0 +1,96 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 3,
+  "metadata": {
+    "timestamp": "2026-12-16T14:35:26+09:00",
+    "component": {
+      "type": "application",
+      "bom-ref": "application:rsa-sha1-sign-test",
+      "name": "rsa_sha1_sign_test",
+      "description": "C test program that generates a 512-bit RSA key pair and signs and verifies a sample message using SHA-1.",
+      "properties": [
+        {
+          "name": "sourceFile",
+          "value": "ch5/rsa_sha1_sign_test.c"
+        },
+        {
+          "name": "analysisMethod",
+          "value": "source-code and Makefile"
+        },
+        {
+          "name": "buildFile",
+          "value": "ch5/Makefile"
+        },
+        {
+          "name": "testCommand",
+          "value": "From the project root: make -C ch5"
+        },
+        {
+          "name": "testSuccessCondition",
+          "value": "Key generation, signing, and signature verification succeed and the program exits with status 0."
+        },
+        {
+          "name": "testCoverage",
+          "value": "The message-tampering failure test is commented out and is not executed."
+        },
+        {
+          "name": "testScript",
+          "value": "From the project root: ./ch5/build.sh builds and runs the RSA-SHA1 test followed by the ML-DSA test; it stops on failure."
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "library:openssl-libcrypto",
+      "name": "OpenSSL libcrypto",
+      "description": "Linked with -lcrypto. The Makefile defaults OPENSSL102 to an openssl-1.0.2u installation path, but the path can be overridden and the actual linked version is not verified."
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:rsa-512",
+      "name": "RSA-512",
+      "description": "RSA key generation and digital signature operations use a 512-bit key. This key size is cryptographically insecure for production use.",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "parameterSetIdentifier": "RSA-512",
+          "cryptoFunctions": [
+            "keygen",
+            "sign",
+            "verify"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:sha-1",
+      "name": "SHA-1",
+      "description": "SHA-1 is selected with EVP_sha1() for the RSA signing and verification operations. SHA-1 is deprecated for digital signatures.",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "SHA-1",
+          "cryptoFunctions": [
+            "digest"
+          ]
+        }
+      }
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "application:rsa-sha1-sign-test",
+      "dependsOn": [
+        "library:openssl-libcrypto",
+        "crypto:rsa-512",
+        "crypto:sha-1"
+      ]
+    }
+  ]
+}

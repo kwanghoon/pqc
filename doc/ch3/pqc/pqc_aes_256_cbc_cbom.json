@@ -1,0 +1,46 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-16T16:18:34+09:00",
+    "component": {
+      "type": "application",
+      "bom-ref": "application:pqc-aes-256-cbc",
+      "name": "pqc_aes_256_cbc",
+      "description": "AES-256-CBC file encryption and decryption test using an in-memory random key and IV. This symmetric-cipher example does not use a post-quantum public-key algorithm.",
+      "properties": [
+        {"name": "sourceFile", "value": "ch3/pqc/pqc_aes_256_cbc.c"},
+        {"name": "analysisMethod", "value": "source-code, Makefile, build.sh and test input"},
+        {"name": "buildFile", "value": "ch3/pqc/Makefile"},
+        {"name": "testCommand", "value": "From the project root: make -C ch3/pqc && cmp ch3/foo.txt ch3/pqc/foo.dec. The Makefile runs the program; the separate cmp checks the output."},
+        {"name": "testScript", "value": "From the project root: ./ch3/build.sh runs and compares the AES-128-CBC test, then the AES-256-CBC test, stopping on failure."},
+        {"name": "testInput", "value": "ch3/foo.txt is the default plaintext input. The program calls RAND_bytes for a 32-byte key and a 16-byte IV on each run but does not check the return values."},
+        {"name": "testOutputs", "value": "ch3/pqc/foo.enc and ch3/pqc/foo.dec. The build script compares ch3/pqc/foo.dec with ch3/foo.txt using cmp."},
+        {"name": "testSuccessCondition", "value": "The program exits with status 0 and cmp confirms that the decrypted output matches the complete input file."},
+        {"name": "testLimitations", "value": "The default test checks a successful round trip, not rejection of modified ciphertext. Output paths can be overwritten; the random key and IV are not saved for later decryption."}
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "library:openssl-libcrypto",
+      "name": "OpenSSL libcrypto",
+      "description": "Linked with -lcrypto. OPENSSL358 defaults to an openssl-3.5.8 installation path; the path and library directory can be overridden and the actual linked version is not verified."
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:aes-256-cbc",
+      "name": "AES-256-CBC",
+      "description": "EVP_aes_256_cbc encrypts and decrypts with a 256-bit key, a 16-byte IV and default PKCS#7 padding. CBC alone does not authenticate the ciphertext.",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {"primitive": "block-cipher", "parameterSetIdentifier": "256", "mode": "cbc", "padding": "pkcs7", "cryptoFunctions": ["encrypt", "decrypt"]}
+      }
+    }
+  ],
+  "dependencies": [
+    {"ref": "application:pqc-aes-256-cbc", "dependsOn": ["library:openssl-libcrypto", "crypto:aes-256-cbc"]}
+  ]
+}

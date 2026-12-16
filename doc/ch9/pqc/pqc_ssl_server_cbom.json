@@ -1,0 +1,61 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-16T16:37:50+09:00",
+    "component": {
+      "type": "application",
+      "bom-ref": "application:pqc-ssl-server",
+      "name": "pqc_ssl_server",
+      "description": "TLS 1.3 server configured for hybrid ML-KEM key exchange and an ML-DSA-65 certificate and private key.",
+      "properties": [
+        {"name": "sourceFile", "value": "ch9/pqc/pqc_ssl_server.c"},
+        {"name": "analysisMethod", "value": "source-code, Makefile and build.sh"},
+        {"name": "buildFile", "value": "ch9/pqc/Makefile"},
+        {"name": "testCommand", "value": "From the project root: make -C ch9/pqc. The Makefile generates ML-DSA-65 CA and server credentials, tests a connection and a different CA, then tests server rejection of an RSA key."},
+        {"name": "testScript", "value": "From the project root: ./ch9/build.sh runs the RSA TLS test followed by the ML-KEM/ML-DSA TLS test, stopping on failure."},
+        {"name": "testInput", "value": "The OpenSSL CLI at OPENSSL358/bin/openssl generates ch9/pqc/pqc-tls-test/BobCert.pem and BobPriv.pem for the server, CA certificates for the clients and a separate RSA certificate and key for the negative test. ML-DSA-65 support is required; no pre-existing certificate files are required."},
+        {"name": "testOutputs", "value": "Generated keys, certificates, requests and logs are stored under ch9/pqc/pqc-tls-test. The server log is overwritten when the server is restarted for the different-CA test."},
+        {"name": "testSuccessCondition", "value": "The initial server exits successfully, client.log reports TLSv1.3 with a group containing MLKEM and Connection Established, the other-CA client exits nonzero and the RSA-key server exits nonzero."},
+        {"name": "testLimitations", "value": "Negative tests accept any nonzero exit, not only the intended rejection. The test uses TCP port 4433 and a one-second startup delay. It recursively removes the configured TEST_DIR before use and writes unencrypted test private keys."}
+      ]
+    }
+  },
+  "components": [
+    {"type": "library", "bom-ref": "library:openssl-libssl", "name": "OpenSSL libssl", "description": "Linked with -lssl. OPENSSL358 defaults to an openssl-3.5.8 installation path; the path and library directory can be overridden and the actual linked version is not verified."},
+    {"type": "library", "bom-ref": "library:openssl-libcrypto", "name": "OpenSSL libcrypto", "description": "Linked with -lcrypto. OPENSSL358 defaults to an openssl-3.5.8 installation path; the path and library directory can be overridden and the actual linked version is not verified."},
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:tls-1-3",
+      "name": "TLS 1.3",
+      "description": "Both minimum and maximum protocol versions are set to TLS 1.3. The cipher suite is negotiated and not explicitly selected by the source.",
+      "cryptoProperties": {"assetType": "protocol", "protocolProperties": {"type": "tls", "version": "1.3", "cryptoRefArray": ["crypto:x25519mlkem768", "crypto:secp384r1mlkem1024", "crypto:ml-dsa-65"]}}
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:x25519mlkem768",
+      "name": "X25519MLKEM768",
+      "description": "One of two configured alternative hybrid key exchange groups; its presence does not establish that it was negotiated.",
+      "cryptoProperties": {"assetType": "algorithm", "algorithmProperties": {"primitive": "combiner"}}
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:secp384r1mlkem1024",
+      "name": "SecP384r1MLKEM1024",
+      "description": "One of two configured alternative hybrid key exchange groups; its presence does not establish that it was negotiated.",
+      "cryptoProperties": {"assetType": "algorithm", "algorithmProperties": {"primitive": "combiner"}}
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:ml-dsa-65",
+      "name": "ML-DSA-65",
+      "description": "The configured TLS signature algorithm is mldsa65. The server checks that its loaded private key matches the certificate and is an ML-DSA-65 key.",
+      "cryptoProperties": {"assetType": "algorithm", "algorithmProperties": {"primitive": "signature", "parameterSetIdentifier": "65", "cryptoFunctions": ["sign"]}}
+    }
+  ],
+  "dependencies": [
+    {"ref": "application:pqc-ssl-server", "dependsOn": ["library:openssl-libssl", "library:openssl-libcrypto", "crypto:tls-1-3"]},
+    {"ref": "crypto:tls-1-3", "dependsOn": ["crypto:x25519mlkem768", "crypto:secp384r1mlkem1024", "crypto:ml-dsa-65"]}
+  ]
+}

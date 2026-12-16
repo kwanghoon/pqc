@@ -1,0 +1,56 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-16T16:09:08+09:00",
+    "component": {
+      "type": "application",
+      "bom-ref": "application:rsatest",
+      "name": "rsatest",
+      "description": "Generates a 1024-bit RSA key pair and performs a single-block RSA-OAEP file encryption and decryption test.",
+      "properties": [
+        {"name": "sourceFile", "value": "ch4/rsatest.c"},
+        {"name": "analysisMethod", "value": "source-code, Makefile, build.sh and test input"},
+        {"name": "buildFile", "value": "ch4/Makefile"},
+        {"name": "testCommand", "value": "From the project root: make -C ch4. This runs rsatest first and rsa_des_crc second."},
+        {"name": "testScript", "value": "From the project root: ./ch4/build.sh runs both RSA tests followed by both ML-KEM tests, stopping on failure."},
+        {"name": "testInput", "value": "ch4/foo.txt is 86 bytes, the maximum plaintext size for one 1024-bit RSA-OAEP block with SHA-1."},
+        {"name": "testOutputs", "value": "ch4/rsatest-test-priv.pem, ch4/rsatest-test-pub.pem, ch4/rsatest-test.enc and ch4/rsatest-test.dec. The generated key pair is subsequently used by the RSA envelope test."},
+        {"name": "testSuccessCondition", "value": "The program exits with status 0 and cmp confirms that the decrypted output matches the complete input file."},
+        {"name": "testLimitations", "value": "Only one RSA-OAEP block is read; longer inputs are truncated and the round-trip comparison fails. Generated private keys are written without encryption, and key and output paths can be overwritten."}
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "library:openssl-libcrypto",
+      "name": "OpenSSL libcrypto",
+      "description": "Linked with -lcrypto. OPENSSL102 defaults to an openssl-1.0.2u installation path; the path can be overridden and the actual linked version is not verified."
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:rsa-1024-oaep",
+      "name": "RSA-1024-OAEP",
+      "description": "Generates a 1024-bit RSA key pair with public exponent RSA_F4 (65537) and uses RSA-OAEP to encrypt and decrypt one block. The RSA key size is too small for production.",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {"primitive": "pke", "parameterSetIdentifier": "1024", "padding": "oaep", "cryptoFunctions": ["keygen", "encrypt", "decrypt"]}
+      }
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:sha-1",
+      "name": "SHA-1",
+      "description": "In the default OpenSSL 1.0.2u implementation, RSA_PKCS1_OAEP_PADDING uses SHA-1 for OAEP and MGF1. The source does not select the OAEP digest explicitly; the actual linked library is not verified.",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {"primitive": "hash", "cryptoFunctions": ["digest"]}
+      }
+    }
+  ],
+  "dependencies": [
+    {"ref": "application:rsatest", "dependsOn": ["library:openssl-libcrypto", "crypto:rsa-1024-oaep", "crypto:sha-1"]}
+  ]
+}

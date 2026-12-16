@@ -1,0 +1,56 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-16T16:34:09+09:00",
+    "component": {
+      "type": "application",
+      "bom-ref": "application:pqc-client0",
+      "name": "pqc_client0",
+      "description": "TCP client that encrypts a timestamp with a pre-shared AES-256-GCM key and sends it to pqc_server0. It does not use a post-quantum public-key algorithm.",
+      "properties": [
+        {"name": "sourceFile", "value": "ch8/pqc/pqc_client0.c"},
+        {"name": "analysisMethod", "value": "source-code, Makefile, build.sh and test fixture metadata"},
+        {"name": "buildFile", "value": "ch8/pqc/Makefile"},
+        {"name": "testCommand", "value": "From the project root: make -C ch8/pqc. The Makefile builds and starts pqc_server0, then runs pqc_client0 with the shared key and with a newly generated random key."},
+        {"name": "testScript", "value": "From the project root: ./ch8/build.sh runs the DES client/server test, followed by the AES-256-GCM client/server test, stopping on failure."},
+        {"name": "testInput", "value": "ch8/pqc/symmKey.sec provides the first 32 key bytes to both programs. The Makefile generates 32 random bytes in ch8/pqc/pqc-wrong-key-test/symmKey.sec for the negative test; no key contents are recorded in this BOM."},
+        {"name": "testOutputs", "value": "The Makefile checks client standard output for connected. with the shared key and authentication fails. with the generated key."},
+        {"name": "testSuccessCondition", "value": "The two client output strings match the expected responses; the client itself returns 0 even when it prints authentication fails."},
+        {"name": "testLimitations", "value": "The negative test treats any non-yes reply as authentication failure and the random key is not explicitly compared to the shared key. The test uses TCP port 9999, a one-second startup delay and a time-skew check; the server binds all interfaces. The Makefile recursively removes the configured WRONG_DIR before testing."}
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "library:openssl-libcrypto",
+      "name": "OpenSSL libcrypto",
+      "description": "Linked with -lcrypto. OPENSSL358 defaults to an openssl-3.5.8 installation path; the path and library directory can be overridden and the actual linked version is not verified."
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:aes-256-gcm",
+      "name": "AES-256-GCM",
+      "description": "Encrypts the timestamp with a 32-byte pre-shared key, a 12-byte random nonce and a 16-byte authentication tag. The server's yes/no response is not protected by this encryption.",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {"primitive": "ae", "parameterSetIdentifier": "256", "mode": "gcm", "cryptoFunctions": ["encrypt", "tag"]}
+      }
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:openssl-rand",
+      "name": "OpenSSL RAND generator",
+      "description": "RAND_bytes generates the 12-byte GCM nonce. The exact random-generator implementation depends on the OpenSSL configuration and is not specified in the source.",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {"primitive": "unknown", "cryptoFunctions": ["generate"]}
+      }
+    }
+  ],
+  "dependencies": [
+    {"ref": "application:pqc-client0", "dependsOn": ["library:openssl-libcrypto", "crypto:aes-256-gcm", "crypto:openssl-rand"]}
+  ]
+}

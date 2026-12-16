@@ -1,0 +1,46 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-16T16:34:09+09:00",
+    "component": {
+      "type": "application",
+      "bom-ref": "application:client0",
+      "name": "client0",
+      "description": "TCP client that encrypts a timestamp with a pre-shared DES-CBC key and sends it to server0.",
+      "properties": [
+        {"name": "sourceFile", "value": "ch8/client0.c"},
+        {"name": "analysisMethod", "value": "source-code, Makefile, build.sh and test fixture metadata"},
+        {"name": "buildFile", "value": "ch8/Makefile"},
+        {"name": "testCommand", "value": "From the project root: make -C ch8. The Makefile builds and starts server0, then runs client0 with the shared key and with a different key."},
+        {"name": "testScript", "value": "From the project root: ./ch8/build.sh runs the DES client/server test, followed by the AES-256-GCM client/server test, stopping on failure."},
+        {"name": "testInput", "value": "ch8/symmKey.sec provides the first 8 key bytes to both programs. The Makefile creates a different 8-byte key in ch8/wrong-key-test/symmKey.sec; no key contents are recorded in this BOM."},
+        {"name": "testOutputs", "value": "The Makefile checks client standard output for connected. with the shared key and authentication fails. with the different key."},
+        {"name": "testSuccessCondition", "value": "The two client output strings match the expected responses; the client itself returns 0 even when it prints authentication fails."},
+        {"name": "testLimitations", "value": "The test uses TCP port 9999, a one-second startup delay and a time-skew check. The server binds all interfaces. Before testing, the Makefile recursively removes the configured WRONG_DIR, potentially deleting existing data; a wrong-key rejection alone does not establish cryptographic integrity."}
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "library:openssl-libcrypto",
+      "name": "OpenSSL libcrypto",
+      "description": "Linked with -lcrypto. OPENSSL102 defaults to an openssl-1.0.2u installation path; the path can be overridden and the actual linked version is not verified."
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:des-cbc",
+      "name": "DES-CBC",
+      "description": "DES_ncbc_encrypt encrypts the timestamp using an 8-byte key and a fixed all-zero IV. DES is obsolete and CBC alone does not authenticate the message.",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {"primitive": "block-cipher", "parameterSetIdentifier": "DES", "mode": "cbc", "cryptoFunctions": ["encrypt"]}
+      }
+    }
+  ],
+  "dependencies": [
+    {"ref": "application:client0", "dependsOn": ["library:openssl-libcrypto", "crypto:des-cbc"]}
+  ]
+}

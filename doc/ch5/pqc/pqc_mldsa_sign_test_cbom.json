@@ -1,0 +1,79 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 3,
+  "metadata": {
+    "timestamp": "2026-12-16T14:35:26+09:00",
+    "component": {
+      "type": "application",
+      "bom-ref": "application:pqc-mldsa-sign-test",
+      "name": "pqc_mldsa_sign_test",
+      "description": "C test program that generates an ML-DSA-65 key pair and signs and verifies a sample message.",
+      "properties": [
+        {
+          "name": "sourceFile",
+          "value": "ch5/pqc/pqc_mldsa_sign_test.c"
+        },
+        {
+          "name": "analysisMethod",
+          "value": "source-code and Makefile"
+        },
+        {
+          "name": "buildFile",
+          "value": "ch5/pqc/Makefile"
+        },
+        {
+          "name": "testCommand",
+          "value": "From the project root: make -C ch5/pqc"
+        },
+        {
+          "name": "testSuccessCondition",
+          "value": "Key generation, signing, and signature verification succeed and the program exits with status 0."
+        },
+        {
+          "name": "testCoverage",
+          "value": "The message-tampering failure test is commented out and is not executed."
+        },
+        {
+          "name": "testScript",
+          "value": "From the project root: ./ch5/build.sh builds and runs the RSA-SHA1 test followed by the ML-DSA test; it stops on failure."
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "library:openssl-libcrypto",
+      "name": "OpenSSL libcrypto",
+      "description": "Linked with -lcrypto. The Makefile defaults OPENSSL358 to an openssl-3.5.8 installation path, but the path and library directory can be overridden and the actual linked version is not verified."
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:ml-dsa-65",
+      "name": "ML-DSA-65",
+      "description": "ML-DSA-65 is used for key generation, signing, and signature verification. The program signs the message directly without selecting a separate digest algorithm.",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "parameterSetIdentifier": "ML-DSA-65",
+          "cryptoFunctions": [
+            "keygen",
+            "sign",
+            "verify"
+          ]
+        }
+      }
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "application:pqc-mldsa-sign-test",
+      "dependsOn": [
+        "library:openssl-libcrypto",
+        "crypto:ml-dsa-65"
+      ]
+    }
+  ]
+}

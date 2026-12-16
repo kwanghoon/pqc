@@ -1,0 +1,46 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-16T16:23:50+09:00",
+    "component": {
+      "type": "application",
+      "bom-ref": "application:mkrand16",
+      "name": "mkrand16",
+      "description": "Generates 16 pseudorandom bytes through the OpenSSL RAND API and prints them in hexadecimal.",
+      "properties": [
+        {"name": "sourceFile", "value": "ch2/mkrand16.c"},
+        {"name": "analysisMethod", "value": "source-code, Makefile and build.sh"},
+        {"name": "buildFile", "value": "ch2/Makefile"},
+        {"name": "testCommand", "value": "From the project root: make -C ch2. This runs mkrand16 followed by rsagenkey, which overwrites its PEM output files."},
+        {"name": "testScript", "value": "From the project root: ./ch2/build.sh runs both chapter 2 programs, then both PQC programs, stopping on failure. Its default OPENSSL358 path does not exist in the current workspace; set OPENSSL358 to the intended installation."},
+        {"name": "testInput", "value": "No input files are required. The program adds eight bytes derived from the current time using RAND_seed before calling RAND_bytes."},
+        {"name": "testOutputs", "value": "Standard output: 16 bytes rendered as 32 hexadecimal characters and a newline; no output file is created by this program."},
+        {"name": "testSuccessCondition", "value": "The Makefile checks the program exit status; the program returns 0 when RAND_bytes succeeds. The script does not check the output format or randomness."},
+        {"name": "testLimitations", "value": "A successful exit does not establish randomness quality. The timestamp supplied to RAND_seed is predictable and must not be relied on as the sole entropy source."}
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "library:openssl-libcrypto",
+      "name": "OpenSSL libcrypto",
+      "description": "Linked with -lcrypto. OPENSSL102 defaults to an openssl-1.0.2u installation path but can be overridden. The Makefile sets LD_LIBRARY_PATH to the installation prefix, not its lib directory; the actual linked and loaded library version is not verified."
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:openssl-rand",
+      "name": "OpenSSL RAND generator",
+      "description": "RAND_seed adds timestamp-derived bytes and RAND_bytes requests 16 bytes. The exact random-generator implementation and other entropy sources depend on the linked OpenSSL configuration and are not established by the source.",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {"primitive": "unknown", "cryptoFunctions": ["generate"]}
+      }
+    }
+  ],
+  "dependencies": [
+    {"ref": "application:mkrand16", "dependsOn": ["library:openssl-libcrypto", "crypto:openssl-rand"]}
+  ]
+}

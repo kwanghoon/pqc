@@ -1,0 +1,46 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-16T16:37:50+09:00",
+    "component": {
+      "type": "application",
+      "bom-ref": "application:ssl-server",
+      "name": "ssl_server",
+      "description": "TLS server that loads a certificate and private key, accepts one connection and echoes request headers.",
+      "properties": [
+        {"name": "sourceFile", "value": "ch9/ssl_server.c"},
+        {"name": "analysisMethod", "value": "source-code, Makefile and build.sh"},
+        {"name": "buildFile", "value": "ch9/Makefile"},
+        {"name": "testCommand", "value": "From the project root: make -C ch9. The Makefile generates RSA CA and server credentials, tests a connection, then retries with a different CA."},
+        {"name": "testScript", "value": "From the project root: ./ch9/build.sh runs the RSA TLS test followed by the ML-KEM/ML-DSA TLS test, stopping on failure."},
+        {"name": "testInput", "value": "The OpenSSL CLI at OPENSSL102/bin/openssl generates ch9/tls-test/BobCert.pem and ch9/tls-test/BobPriv.pem for the server and CA certificates for the clients. No pre-existing certificate files are required."},
+        {"name": "testOutputs", "value": "Generated keys, certificates, requests and logs are stored under ch9/tls-test. The server log is overwritten when the server is restarted for the negative test."},
+        {"name": "testSuccessCondition", "value": "The initial server exits successfully and the client log contains Connection Established; the client run with the other CA must exit nonzero."},
+        {"name": "testLimitations", "value": "Any nonzero client exit in the other-CA test is accepted, not just certificate rejection. The test uses TCP port 4433 and a one-second startup delay. It recursively removes the configured TEST_DIR before use and writes unencrypted test private keys."}
+      ]
+    }
+  },
+  "components": [
+    {"type": "library", "bom-ref": "library:openssl-libssl", "name": "OpenSSL libssl", "description": "Linked with -lssl. OPENSSL102 defaults to an openssl-1.0.2u installation path; the path can be overridden and the actual linked version is not verified."},
+    {"type": "library", "bom-ref": "library:openssl-libcrypto", "name": "OpenSSL libcrypto", "description": "Linked with -lcrypto. OPENSSL102 defaults to an openssl-1.0.2u installation path; the path can be overridden and the actual linked version is not verified."},
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:tls",
+      "name": "TLS",
+      "description": "SSLv23_server_method is used without an explicit protocol version, group or cipher suite restriction in the source. The actual negotiated settings depend on OpenSSL configuration and the peer and are not established by this CBOM.",
+      "cryptoProperties": {"assetType": "protocol", "protocolProperties": {"type": "tls"}}
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:rsa-test",
+      "name": "RSA test credentials",
+      "description": "The Makefile generates 2048-bit RSA CA and server keys and certificates for this test. The server source loads a certificate and matching private key but does not itself require an RSA key.",
+      "cryptoProperties": {"assetType": "algorithm", "algorithmProperties": {"primitive": "unknown", "parameterSetIdentifier": "2048"}}
+    }
+  ],
+  "dependencies": [
+    {"ref": "application:ssl-server", "dependsOn": ["library:openssl-libssl", "library:openssl-libcrypto", "crypto:tls", "crypto:rsa-test"]}
+  ]
+}

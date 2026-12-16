@@ -1,0 +1,46 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-16T16:34:09+09:00",
+    "component": {
+      "type": "application",
+      "bom-ref": "application:pqc-server0",
+      "name": "pqc_server0",
+      "description": "TCP server that authenticates and decrypts AES-256-GCM timestamps with a pre-shared key and returns yes or no. It does not use a post-quantum public-key algorithm.",
+      "properties": [
+        {"name": "sourceFile", "value": "ch8/pqc/pqc_server0.c"},
+        {"name": "analysisMethod", "value": "source-code, Makefile, build.sh and test fixture metadata"},
+        {"name": "buildFile", "value": "ch8/pqc/Makefile"},
+        {"name": "testCommand", "value": "From the project root: make -C ch8/pqc. The Makefile builds and starts pqc_server0, then runs pqc_client0 with the shared key and with a newly generated random key."},
+        {"name": "testScript", "value": "From the project root: ./ch8/build.sh runs the DES client/server test, followed by the AES-256-GCM client/server test, stopping on failure."},
+        {"name": "testInput", "value": "ch8/pqc/symmKey.sec provides the first 32 key bytes to both programs. The Makefile generates 32 random bytes in ch8/pqc/pqc-wrong-key-test/symmKey.sec for the negative test; no key contents are recorded in this BOM."},
+        {"name": "testOutputs", "value": "The server returns yes or no; the Makefile checks client output for connected. with the shared key and authentication fails. with the generated key."},
+        {"name": "testSuccessCondition", "value": "Both client output strings match the expected responses. The server accepts timestamps only after GCM verification and when their seconds differ by less than two; the Makefile terminates it after testing."},
+        {"name": "testLimitations", "value": "The negative test treats any non-yes reply as authentication failure and the random key is not explicitly compared to the shared key. The test uses TCP port 9999 and a one-second startup delay; the server binds all interfaces. The Makefile recursively removes the configured WRONG_DIR before testing."}
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "library:openssl-libcrypto",
+      "name": "OpenSSL libcrypto",
+      "description": "Linked with -lcrypto. OPENSSL358 defaults to an openssl-3.5.8 installation path; the path and library directory can be overridden and the actual linked version is not verified."
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:aes-256-gcm",
+      "name": "AES-256-GCM",
+      "description": "Authenticates and decrypts the timestamp using a 32-byte pre-shared key, the received 12-byte nonce and 16-byte tag. The yes/no response is not protected by this encryption.",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {"primitive": "ae", "parameterSetIdentifier": "256", "mode": "gcm", "cryptoFunctions": ["decrypt", "verify"]}
+      }
+    }
+  ],
+  "dependencies": [
+    {"ref": "application:pqc-server0", "dependsOn": ["library:openssl-libcrypto", "crypto:aes-256-gcm"]}
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-16T16:23:50+09:00",
+    "component": {
+      "type": "application",
+      "bom-ref": "application:rsagenkey",
+      "name": "rsagenkey",
+      "description": "Generates a 512-bit RSA key pair and writes PEM public and private key files.",
+      "properties": [
+        {"name": "sourceFile", "value": "ch2/rsagenkey.c"},
+        {"name": "analysisMethod", "value": "source-code, Makefile and build.sh"},
+        {"name": "buildFile", "value": "ch2/Makefile"},
+        {"name": "testCommand", "value": "From the project root: make -C ch2. This runs mkrand16 followed by rsagenkey."},
+        {"name": "testScript", "value": "From the project root: ./ch2/build.sh runs both chapter 2 programs, then both PQC programs, stopping on failure. Its default OPENSSL358 path does not exist in the current workspace; set OPENSSL358 to the intended installation."},
+        {"name": "testInput", "value": "No input files are required. The program adds eight bytes derived from the current time using RAND_seed before generating the key pair."},
+        {"name": "testOutputs", "value": "ch2/pubKey.pem and ch2/privKey.pem when run by the Makefile. Existing files are overwritten; the private key is written without encryption."},
+        {"name": "testSuccessCondition", "value": "The Makefile checks the process exit status only; it does not parse the PEM files or verify that the keys match."},
+        {"name": "testLimitations", "value": "The program reports PEM write failures but may still return 0, and it does not check fclose results. Successful execution alone does not establish valid output. The timestamp seed is predictable and must not be relied on as the sole entropy source."}
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "library:openssl-libcrypto",
+      "name": "OpenSSL libcrypto",
+      "description": "Linked with -lcrypto. OPENSSL102 defaults to an openssl-1.0.2u installation path but can be overridden. The Makefile sets LD_LIBRARY_PATH to the installation prefix, not its lib directory; the actual linked and loaded library version is not verified."
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:rsa-512",
+      "name": "RSA-512",
+      "description": "RSA_generate_key creates a 512-bit key pair with public exponent RSA_F4 (65537). This RSA key size is insecure for production.",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {"primitive": "unknown", "parameterSetIdentifier": "512", "cryptoFunctions": ["keygen"]}
+      }
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:openssl-rand",
+      "name": "OpenSSL RAND generator",
+      "description": "RAND_seed adds timestamp-derived bytes before RSA key generation. The exact random-generator implementation and other entropy sources depend on the linked OpenSSL configuration and are not established by the source.",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {"primitive": "unknown", "cryptoFunctions": ["generate"]}
+      }
+    }
+  ],
+  "dependencies": [
+    {"ref": "application:rsagenkey", "dependsOn": ["library:openssl-libcrypto", "crypto:rsa-512", "crypto:openssl-rand"]}
+  ]
+}

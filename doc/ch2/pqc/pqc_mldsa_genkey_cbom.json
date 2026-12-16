@@ -1,0 +1,56 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-16T16:23:50+09:00",
+    "component": {
+      "type": "application",
+      "bom-ref": "application:pqc-mldsa-genkey",
+      "name": "pqc_mldsa_genkey",
+      "description": "Generates an ML-DSA-65 key pair and writes PEM public and private key files.",
+      "properties": [
+        {"name": "sourceFile", "value": "ch2/pqc/pqc_mldsa_genkey.c"},
+        {"name": "analysisMethod", "value": "source-code, Makefile and build.sh"},
+        {"name": "buildFile", "value": "ch2/pqc/Makefile"},
+        {"name": "testCommand", "value": "From the project root: make -C ch2/pqc. This runs pqc_mkrand16 followed by pqc_mldsa_genkey."},
+        {"name": "testScript", "value": "From the project root: ./ch2/build.sh runs both chapter 2 programs, then both PQC programs, stopping on failure. Its default OPENSSL358 path does not exist in the current workspace; set OPENSSL358 to the intended installation."},
+        {"name": "testInput", "value": "No input files are required. The program adds eight bytes derived from the current time using RAND_seed before generating the key pair."},
+        {"name": "testOutputs", "value": "ch2/pqc/pubKey.pem and ch2/pqc/privKey.pem when run by the Makefile. Existing files are overwritten; the private key is written without encryption."},
+        {"name": "testSuccessCondition", "value": "The Makefile checks the process exit status only; it does not parse the PEM files or verify that the keys match."},
+        {"name": "testLimitations", "value": "The program returns failure on PEM write errors but does not check fclose results. Successful execution alone does not establish valid output. The timestamp seed is predictable and must not be relied on as the sole entropy source."}
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "library:openssl-libcrypto",
+      "name": "OpenSSL libcrypto",
+      "description": "Linked with -lcrypto. The Makefile defaults OPENSSL358 to an openssl-3.5.8 installation path; the path and library directory can be overridden and the actual linked version is not verified."
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:ml-dsa-65",
+      "name": "ML-DSA-65",
+      "description": "EVP_PKEY_keygen generates an ML-DSA-65 key pair. The program does not sign or verify messages.",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {"primitive": "signature", "parameterSetIdentifier": "65", "cryptoFunctions": ["keygen"]}
+      }
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:openssl-rand",
+      "name": "OpenSSL RAND generator",
+      "description": "RAND_seed adds timestamp-derived bytes before ML-DSA key generation. The exact random-generator implementation and other entropy sources depend on the linked OpenSSL configuration and are not established by the source.",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {"primitive": "unknown", "cryptoFunctions": ["generate"]}
+      }
+    }
+  ],
+  "dependencies": [
+    {"ref": "application:pqc-mldsa-genkey", "dependsOn": ["library:openssl-libcrypto", "crypto:ml-dsa-65", "crypto:openssl-rand"]}
+  ]
+}
