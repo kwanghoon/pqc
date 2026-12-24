@@ -1,4 +1,4 @@
-# OpenSSL을 이용한 컴퓨터 시스템 보안 예제 모음
+# OpenSSL을 이용한 컴퓨터 시스템 보안 예제
 
 『OpenSSL을 이용한 컴퓨터 시스템 보안(2판)』(최태영 저)에서 발췌한 OpenSSL 예제 프로그램 모음입니다.
 각 디렉터리는 책의 장(chapter)에 대응하며, 난수 생성부터 대칭키/공개키 암호화, 전자서명, 소켓 통신, SSL/TLS 통신까지 실습 코드를 담고 있습니다.
@@ -77,3 +77,8 @@ $OPENSSL102/bin/openssl version
 OpenSSL 1.0.2u  20 Dec 2019
 ```
 
+## Acknowledgement
+
+This work was supported by Institute of Information & communications Technology Planning & Evaluation (IITP) grant funded by the Korea government (MSIT) (No. RS-2026-25528270, DevOps-based Post Quantum Cryptography Switching Automation Technology and Open Platform Technology).
+
+본 연구성과는 과학기술정보통신부・정보통신기획평가원의 '범국가양자내성암호전환핵심기술개발' 사업(No. RS-2026-25528270, DevOps 기반 양자내성암호 전환 자동화 기술 및 오픈플랫폼 개발)으로 수행한 결과입니다.
